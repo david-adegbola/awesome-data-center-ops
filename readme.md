@@ -21,7 +21,6 @@ New to data center operations? Start with the [Junior Data Center Technician Roa
 - [Regional Safety Cards](#regional-safety-cards)
 - [Hands-On Labs & Practice](#hands-on-labs--practice)
 - [Books & Communities](#books--communities)
-- [Related Lists](#related-lists)
 
 ## DCIM & Source of Truth
 
@@ -36,7 +35,7 @@ New to data center operations? Start with the [Junior Data Center Technician Roa
 - [DMTF Redfish](https://www.dmtf.org/standards/redfish) - Modern RESTful, JSON-based open standard replacing IPMI for secure out-of-band server, power, and cooling management.
 - [FreeIPMI](https://www.gnu.org/software/freeipmi/) - GNU implementation of the Intelligent Platform Management Interface (IPMI) specification for sensor and chassis control.
 - [ipmitool](https://github.com/ipmitool/ipmitool) - Classic command-line utility for managing and configuring IPMI-enabled hardware and BMCs.
-- [minicom](https://salsa.debian.org/minicom/minicom) - Menu-driven serial communications program used with console cables to configure switches and headless servers.
+- [minicom](https://salsa.debian.org/minicom-team/minicom) - Menu-driven serial communications program used with console cables to configure switches and headless servers.
 - [OpenBMC](https://github.com/openbmc/openbmc) - Linux Foundation project providing an open-source Baseboard Management Controller firmware stack supporting Redfish and IPMI.
 - [picocom](https://github.com/npat-efault/picocom) - Minimal, lightweight serial terminal emulator favored for quick RJ45-to-USB console sessions on switches and BMCs.
 - [Redfish Dev Server](https://github.com/microsoft/redfish-dev-server) - Stateful Redfish API simulator with CRUD support, Docker deployment, and a web control panel for BMC testing.
@@ -86,7 +85,7 @@ New to data center operations? Start with the [Junior Data Center Technician Roa
 - [DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) - Prometheus exporter exposing NVIDIA GPU utilization, power draw, thermal, and XID error metrics.
 - [NVIDIA Collective Communications Library (NCCL)](https://github.com/NVIDIA/nccl) - Multi-GPU and multi-node collective communication primitives optimized for NVLink, PCIe, and InfiniBand/RoCE.
 - [NVIDIA DCGM](https://github.com/NVIDIA/DCGM) - Data Center GPU Manager for health monitoring, diagnostics, alerts, and Prometheus telemetry on GPU clusters.
-- [OCP Advanced Cooling Solutions](https://www.opencompute.org/projects/advanced-cooling-solutions) - Open specifications for direct-to-chip cold plates, rear-door heat exchangers, and immersion cooling.
+- [OCP Cooling Environments](https://www.opencompute.org/projects/cooling-environments) - Open specifications for direct-to-chip cold plates, rear-door heat exchangers, and immersion cooling.
 - [Open Compute Project (OCP)](https://www.opencompute.org) - Open specifications and community designs for hyperscale and AI rack, server, power, and cooling hardware.
 - [Open Rack v3 (ORv3)](https://www.opencompute.org/projects/rack-and-power) - OCP specification for 48V DC distribution, blind-mate liquid cooling manifolds, and high-density 21-inch racks.
 - [Slurm Workload Manager](https://slurm.schedmd.com) - Fault-tolerant, scalable cluster management and job scheduling system for large Linux and GPU clusters.

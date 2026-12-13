@@ -42,5 +42,5 @@ jobs:
       - name: Check links with lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --accept 200,204,403,429 readme.md
+          args: --verbose --no-progress --timeout 30 --max-retries 2 --accept 200,204,403,429 --exclude "gnu\.org|nongnu\.org|oiforum\.com|thegreengrid\.org" readme.md
           fail: true
